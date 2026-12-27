@@ -34,7 +34,7 @@ On first launch, RSCode offers to import once when it finds a supported editor i
 
 The automatic offer is skipped when RSCode is started with `--user-data-dir` or in portable mode; you can still run the Command Palette command manually if a supported editor is detected.
 
-Choose which settings, keyboard shortcuts, snippets, extensions, UI state and recently opened local folders or files to import into the current profile. Settings and extensions for features RSCode leaves out, including AI, sign-in, Microsoft services, telemetry and remote development, are not imported. Extensions are installed from Open VSX when available; otherwise RSCode tries to copy them from the source editor's extensions folder, which may be needed for Marketplace-only extensions. Publisher trust may be requested.
+Choose which settings, keyboard shortcuts, snippets, extensions, UI state and recently opened local folders or files to import into the current profile. Settings for features RSCode leaves out, including AI, sign-in, telemetry, remote development and settings sync, are not imported, as are extensions for AI, remote development, Live Share and editor-owned features. Extensions are installed from Open VSX when available; otherwise RSCode tries to copy them from the source editor's extensions folder, which may be needed for Marketplace-only extensions. Publisher trust may be requested.
 
 The importer checks these standard locations. `<editor>` is `Code` (VS Code Stable), `Code - Insiders`, `Cursor` or `VSCodium`; extension paths correspond to those editors in the same order.
 
